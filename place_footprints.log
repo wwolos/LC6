@@ -1,1 +1,109 @@
-/home/wiktor/projects/LEDcontroller/LEDControllerPCB/place_footprints.log
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 674:Plugin executed on: 'linux'
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 675:Plugin executed with python version: '3.14.5 (main, May 10 2026, 18:26:20) [GCC 16.1.1 20260430]'
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 676:KiCad build version: 10.0.3
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 677:Plugin version: 5.0.0
+
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 678:Frame repr: <wx._core.Frame object at 0x7f4e149dac30>
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 121:getting a list of all footprints on board
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP13 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C11 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP4 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint CN5 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint J1 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP8 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C3 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R21 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R17 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint CN3 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R7 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R14 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R13 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint LED3 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint LED7 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP1 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint L2 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R25 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint LED10 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R19 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP9 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R22 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C9 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R15 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R31 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint JP1 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R20 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R3 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint CN1 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint LED2 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R2 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R32 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R16 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U5 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint CN6 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint LED5 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R23 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint Q1 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R30 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP6 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R27 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R8 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint LED6 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R26 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U1 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP3 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint Q3 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R34 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW3 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R18 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint CN2 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint LED8 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R12 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R24 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U2 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint Q2 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R33 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW1 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C13 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP12 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP7 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint LED4 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint LED9 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C12 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R4 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW4 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint Q6 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C15 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R28 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C14 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R10 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C2 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP10 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint C10 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R11 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R29 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint Q5 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP11 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP2 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint Q7 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint SW2 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint TP5 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint CN7 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint U4 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint Q4 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint CN4 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R9 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.place_footprints 156:Footprint R1 on root level
+06-11 00:28:35 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 717:Reference footprint='CN1'
+06-11 00:28:36 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 858:Reference designator is: CN
+06-11 00:28:36 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 859:Reference number is: 1
+06-11 00:28:36 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 891:Sorted and filtered list:
+['CN1', 'CN2', 'CN3', 'CN4', 'CN5', 'CN6', 'CN7']
+06-11 00:28:36 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 376:wx.Colour(49, 49, 58, 255)
+06-11 00:28:43 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 507:'11'
+06-11 00:28:43 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 553:Preparing config for reference linear
+06-11 00:28:43 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 573:Saving config file
+06-11 00:28:43 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 575:Saved the config file
+06-11 00:28:43 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 929:Footprints to place:
+['CN1', 'CN2', 'CN3', 'CN4', 'CN5', 'CN6']
+06-11 00:28:43 com_github_MitjaNemec_PlaceFootprints.place_footprints 396:Starting placing with linear layout
+06-11 00:28:43 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 970:Placing complete
