@@ -550,7 +550,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "/home/wiktor/Desktop/",
+      "plot": "gerbers/",
       "specctra_dsn": "",
       "vrml": ""
     },
