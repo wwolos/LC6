@@ -2798,6 +2798,197 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ee2kc:CL10A226MP8NUNE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CL10A226MP8NUNE"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ee2kc:C0603"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A226MP8NUNE_22uF-226-20-10V_C86295.html"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "SAMSUNG(三星)"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL10A226MP8NUNE"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C86295"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C86295"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CL10A226MP8NUNE_0_1"
+				(polyline
+					(pts
+						(xy -0.51 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 -2.03) (xy -0.51 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.51 2.03) (xy 0.51 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.51 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ee2kc:ESP-WROOM-32E"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4658,197 +4849,6 @@
 					(at 5.08 -1.27 180)
 					(length 2.54)
 					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "ee2kc:HGC1206R5226K160NSPJ"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "HGC1206R5226K160NSPJ"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "ee2kc:C1206"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C7472971.pdf"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Chinocera(华瓷)"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "HGC1206R5226K160NSPJ"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C7472971"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "C7472971"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HGC1206R5226K160NSPJ_0_1"
-				(polyline
-					(pts
-						(xy -0.51 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.51 -2.03) (xy -0.51 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.51 2.03) (xy 0.51 -2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 0.51 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6827,12 +6827,6 @@
 		(uuid "9445f893-361b-4ed4-822a-954c8c403331")
 	)
 	(junction
-		(at 120.65 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "95ff6910-89db-444a-b026-660e3e75d3ee")
-	)
-	(junction
 		(at 34.29 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6878,7 +6872,7 @@
 		(at 154.94 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "caaa95f6-82ba-4758-9c2b-30d1d452418f")
+		(uuid "c7611e33-37fc-49b4-aa39-5f2c8611a313")
 	)
 	(junction
 		(at 142.24 170.18)
@@ -7212,7 +7206,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 83.82) (xy 120.65 83.82)
+			(xy 127 83.82) (xy 127 87.63)
 		)
 		(stroke
 			(width 0)
@@ -9386,17 +9380,17 @@
 	)
 	(global_label "BOOT"
 		(shape input)
-		(at 116.84 83.82 270)
+		(at 127 83.82 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ea0f1c0e-0921-418a-8287-9d297a7f8a0a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 116.84 91.7038 90)
+			(at 127 75.9362 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9404,7 +9398,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -10632,7 +10626,7 @@
 	)
 	(symbol
 		(lib_id "ee2kc:HX3X4X2-2P-1.6NTACTILESWITCH")
-		(at 119.38 99.06 90)
+		(at 125.73 92.71 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10642,7 +10636,7 @@
 		(dnp no)
 		(uuid "0f1a38fe-b179-44d2-a5ec-75967e4bd44c")
 		(property "Reference" "SW2"
-			(at 121.92 98.806 90)
+			(at 128.27 92.456 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10653,7 +10647,7 @@
 			)
 		)
 		(property "Value" "HX 3X4X2-2P-1.6N TACTILE SWITCH"
-			(at 121.92 100.3299 90)
+			(at 128.27 93.9799 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10665,7 +10659,7 @@
 			)
 		)
 		(property "Footprint" "ee2kc:KEY-SMD_L4.0-W3.0-LS4.9-1"
-			(at 128.27 99.06 0)
+			(at 134.62 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10676,7 +10670,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234124.pdf"
-			(at 130.81 99.06 0)
+			(at 137.16 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10687,7 +10681,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 119.38 99.06 0)
+			(at 125.73 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10698,7 +10692,7 @@
 			)
 		)
 		(property "Manufacturer" "hanxia(韩下)"
-			(at 133.35 99.06 0)
+			(at 139.7 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10709,7 +10703,7 @@
 			)
 		)
 		(property "MPN" "HX 3x4x2-2P-1.6N TACTILE SWITCH"
-			(at 135.89 99.06 0)
+			(at 142.24 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10720,7 +10714,7 @@
 			)
 		)
 		(property "LCSC Part" "C49234124"
-			(at 138.43 99.06 0)
+			(at 144.78 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12790,7 +12784,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 104.14 0)
+		(at 127 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12801,7 +12795,7 @@
 		(fields_autoplaced yes)
 		(uuid "314330c3-41c9-437b-ac23-1cb1b15c6e2e")
 		(property "Reference" "#PWR09"
-			(at 120.65 110.49 0)
+			(at 127 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12812,7 +12806,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 109.22 0)
+			(at 127 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12822,7 +12816,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 104.14 0)
+			(at 127 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12833,7 +12827,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 104.14 0)
+			(at 127 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12844,7 +12838,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 120.65 104.14 0)
+			(at 127 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13950,85 +13944,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 130.81 83.82 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f61c522-2459-4121-bb49-025c4dd166be")
-		(property "Reference" "#PWR013"
-			(at 127 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 134.62 83.8199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 130.81 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 130.81 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8aa99ef5-5c04-46de-b26d-101b47d1a0ee")
-		)
-		(instances
-			(project "LEDControllerPCB"
-				(path "/8d4e875b-3240-429a-9c51-08294f92f143"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ee2kc:FRC0603F1000TS")
 		(at 91.44 177.8 90)
 		(unit 1)
@@ -14523,121 +14438,6 @@
 			(project "LEDControllerPCB"
 				(path "/8d4e875b-3240-429a-9c51-08294f92f143"
 					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ee2kc:FRC0603J103TS")
-		(at 120.65 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4a6276e9-d167-4731-ae71-57f3f9a55521")
-		(property "Reference" "R3"
-			(at 123.19 87.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10K"
-			(at 123.19 90.1699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "ee2kc:R0603"
-			(at 128.27 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2930027.pdf"
-			(at 130.81 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 120.65 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "FOJAN(富捷)"
-			(at 133.35 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "FRC0603J103 TS"
-			(at 135.89 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2930027"
-			(at 138.43 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3a1b8488-27fa-4fef-a6a6-7e336d65bbc9")
-		)
-		(pin "2"
-			(uuid "3b74d609-6f2e-4ba7-8f69-7694f8eaf694")
-		)
-		(instances
-			(project "LEDControllerPCB"
-				(path "/8d4e875b-3240-429a-9c51-08294f92f143"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -15917,7 +15717,7 @@
 	)
 	(symbol
 		(lib_id "ee2kc:HX3X4X2-2P-1.6NTACTILESWITCH")
-		(at 153.67 99.06 90)
+		(at 153.67 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15927,7 +15727,7 @@
 		(dnp no)
 		(uuid "68c9dc00-5fd3-43aa-8a08-f643082515cc")
 		(property "Reference" "SW1"
-			(at 158.242 99.314 90)
+			(at 158.242 89.154 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15937,7 +15737,7 @@
 			)
 		)
 		(property "Value" "HX 3X4X2-2P-1.6N TACTILE SWITCH"
-			(at 151.13 99.06 0)
+			(at 151.13 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15948,7 +15748,7 @@
 			)
 		)
 		(property "Footprint" "ee2kc:KEY-SMD_L4.0-W3.0-LS4.9-1"
-			(at 162.56 99.06 0)
+			(at 162.56 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15959,7 +15759,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234124.pdf"
-			(at 165.1 99.06 0)
+			(at 165.1 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15970,7 +15770,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 99.06 0)
+			(at 153.67 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15981,7 +15781,7 @@
 			)
 		)
 		(property "Manufacturer" "hanxia(韩下)"
-			(at 167.64 99.06 0)
+			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15992,7 +15792,7 @@
 			)
 		)
 		(property "MPN" "HX 3x4x2-2P-1.6N TACTILE SWITCH"
-			(at 170.18 99.06 0)
+			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16003,7 +15803,7 @@
 			)
 		)
 		(property "LCSC Part" "C49234124"
-			(at 172.72 99.06 0)
+			(at 172.72 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18693,7 +18493,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 154.94 104.14 0)
+		(at 154.94 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18703,7 +18503,7 @@
 		(dnp no)
 		(uuid "95de064a-be5c-4e72-a1da-2d5890f69e4a")
 		(property "Reference" "#PWR07"
-			(at 154.94 110.49 0)
+			(at 154.94 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18714,7 +18514,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 152.908 109.474 0)
+			(at 152.908 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18725,7 +18525,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 104.14 0)
+			(at 154.94 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18736,7 +18536,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 104.14 0)
+			(at 154.94 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18747,7 +18547,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 104.14 0)
+			(at 154.94 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20316,119 +20116,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ee2kc:FRC0603J103TS")
-		(at 125.73 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bbb6969a-a852-45b5-8aa7-53cf9d21ab67")
-		(property "Reference" "R2"
-			(at 125.73 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 125.73 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ee2kc:R0603"
-			(at 125.73 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2930027.pdf"
-			(at 125.73 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 125.73 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "FOJAN(富捷)"
-			(at 125.73 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "FRC0603J103 TS"
-			(at 125.73 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2930027"
-			(at 125.73 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f22854dc-b258-486c-9bc9-7762d5f56ae8")
-		)
-		(pin "2"
-			(uuid "fcf42763-0d92-4dc0-9f47-00cfe5971964")
-		)
-		(instances
-			(project "LEDControllerPCB"
-				(path "/8d4e875b-3240-429a-9c51-08294f92f143"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 189.23 130.81 270)
 		(unit 1)
@@ -20967,7 +20654,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ee2kc:HGC1206R5226K160NSPJ")
+		(lib_id "ee2kc:CL10A226MP8NUNE")
 		(at 147.32 40.64 270)
 		(unit 1)
 		(body_style 1)
@@ -21000,7 +20687,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ee2kc:C1206"
+		(property "Footprint" "ee2kc:C0603"
 			(at 139.7 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21011,7 +20698,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7472971.pdf"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A226MP8NUNE_22uF-226-20-10V_C86295.html"
 			(at 137.16 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21033,7 +20720,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Chinocera(华瓷)"
+		(property "Manufacturer" "SAMSUNG(三星)"
 			(at 134.62 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21044,7 +20731,7 @@
 				)
 			)
 		)
-		(property "MPN" "HGC1206R5226K160NSPJ"
+		(property "MPN" "CL10A226MP8NUNE"
 			(at 132.08 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21055,7 +20742,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C7472971"
+		(property "LCSC Part" "C86295"
 			(at 129.54 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21345,121 +21032,6 @@
 			(project "LEDControllerPCB"
 				(path "/8d4e875b-3240-429a-9c51-08294f92f143"
 					(reference "TP8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ee2kc:FRC0603J103TS")
-		(at 154.94 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c594ab29-dedd-419c-96b7-c69beaa75087")
-		(property "Reference" "R4"
-			(at 157.48 87.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10K"
-			(at 157.48 90.1699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "ee2kc:R0603"
-			(at 162.56 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2930027.pdf"
-			(at 165.1 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 154.94 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "FOJAN(富捷)"
-			(at 167.64 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "FRC0603J103 TS"
-			(at 170.18 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2930027"
-			(at 172.72 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ac7a3c7b-0bb0-439b-9477-1a38292857aa")
-		)
-		(pin "2"
-			(uuid "4e172f9c-0b76-4f2f-b5d3-6cb4ea2d783e")
-		)
-		(instances
-			(project "LEDControllerPCB"
-				(path "/8d4e875b-3240-429a-9c51-08294f92f143"
-					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -24625,7 +24197,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ee2kc:HGC1206R5226K160NSPJ")
+		(lib_id "ee2kc:CL10A226MP8NUNE")
 		(at 160.02 27.94 90)
 		(unit 1)
 		(body_style 1)
@@ -24658,7 +24230,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ee2kc:C1206"
+		(property "Footprint" "ee2kc:C0603"
 			(at 167.64 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -24669,7 +24241,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C7472971.pdf"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A226MP8NUNE_22uF-226-20-10V_C86295.html"
 			(at 170.18 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -24691,7 +24263,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Chinocera(华瓷)"
+		(property "Manufacturer" "SAMSUNG(三星)"
 			(at 172.72 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -24702,7 +24274,7 @@
 				)
 			)
 		)
-		(property "MPN" "HGC1206R5226K160NSPJ"
+		(property "MPN" "CL10A226MP8NUNE"
 			(at 175.26 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -24713,7 +24285,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C7472971"
+		(property "LCSC Part" "C86295"
 			(at 177.8 27.94 0)
 			(hide yes)
 			(show_name no)
